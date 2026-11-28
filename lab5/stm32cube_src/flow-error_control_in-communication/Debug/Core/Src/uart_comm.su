@@ -1,0 +1,4 @@
+uart_comm.c:26:13:send_packet	8	static
+uart_comm.c:31:13:build_packet	16	static
+uart_comm.c:37:13:start_transaction	8	static
+uart_comm.c:45:6:uart_communication_fsm	16	static
